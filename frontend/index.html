@@ -2360,7 +2360,11 @@ details.issue-card[open] {
   .workspace{gap:14px}
   #workspace > .panel{grid-column:1 !important;min-width:0}
   .panel-header{padding:12px 14px}
+  .editor-footer{align-items:stretch;flex-direction:column;gap:8px}
+  .editor-footer > div:last-child{align-items:stretch;flex-direction:column;gap:8px;min-width:0}
   .mode-row{gap:6px;padding:10px 14px}
+  .editor-footer .mode-row{width:100%}
+  .editor-footer > div:last-child > .shortcut-hint{align-self:center}
   .mode-btn{padding:8px 4px;font-size:0.74rem}
   .analyze-row{padding:10px 14px}
   .btn-analyze{padding:14px}
@@ -2378,6 +2382,10 @@ details.issue-card[open] {
 }
 @media(max-width:400px){
   .app{padding:0 14px 60px}
+  nav{margin:0 -14px}
+  .nav-links{gap:6px}
+  .nav-links .lang-select{width:120px;padding-inline:6px}
+  .nav-links .nav-link{padding-inline:6px}
   .hero h1{font-size:1.9rem}
   .lang-tab{padding:7px 10px;font-size:0.72rem}
   .result-tab{padding:9px 12px;font-size:0.75rem}
