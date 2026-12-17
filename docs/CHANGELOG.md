@@ -34,6 +34,9 @@ All notable changes to QyverixAI are documented in this file.
   parse failures.
 
 ### Fixed
+- The mobile analysis workspace now keeps its mode controls, Analyze action,
+  and results within narrow phone viewports without page-level horizontal
+  overflow (#1338).
 - Collaboration sync failures and unexpected WebSocket disconnects in
   `frontend/index.html` now surface a **Retry Sync** button (`#collabRetryBtn`)
   and preserve pending local edits across reconnects instead of overwriting the
